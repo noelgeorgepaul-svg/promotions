@@ -61,6 +61,33 @@
       background-size: 16px 16px;
     }
 
+    /* Theme 4: Lotus Royal (Inspired by Lotus Supermarket: Royal Blue, Magenta Lotus Pink & Lime Green) */
+    .theme-lotus {
+      background-color: #06149E;
+      background-image:
+        radial-gradient(ellipse at 18% 15%, rgba(255, 0, 212, 0.28) 0%, transparent 52%),
+        radial-gradient(ellipse at 85% 88%, rgba(57, 255, 20, 0.18) 0%, transparent 55%),
+        linear-gradient(135deg, #0D25E6 0%, #06149E 55%, #030A5E 100%);
+    }
+
+    /* Theme 5: Spice Terracotta & Chilli Red (Rich Kerala Spice Market Crimson & Gold) */
+    .theme-spice {
+      background-color: #7F1D1D;
+      background-image:
+        radial-gradient(ellipse at 20% 15%, rgba(247, 198, 0, 0.25) 0%, transparent 52%),
+        radial-gradient(ellipse at 85% 85%, rgba(69, 10, 10, 0.7) 0%, transparent 60%),
+        linear-gradient(135deg, #B91C1C 0%, #7F1D1D 55%, #450A0A 100%);
+    }
+
+    /* Theme 6: Coastal Backwaters Teal (Kerala Lagoon Teal & Coconut Cream) */
+    .theme-coastal {
+      background-color: #0F4C5C;
+      background-image:
+        radial-gradient(ellipse at 15% 15%, rgba(251, 176, 59, 0.25) 0%, transparent 50%),
+        radial-gradient(ellipse at 85% 88%, rgba(8, 47, 73, 0.7) 0%, transparent 60%),
+        linear-gradient(135deg, #16697A 0%, #0F4C5C 55%, #082F49 100%);
+    }
+
     /* Warm Cream Poster Board */
     .poster-parchment {
       background-color: #FFFDF5;
@@ -210,12 +237,12 @@
         
         <!-- Brand Colour Theme Selector -->
         <div class="bg-[#1a241c] p-3.5 rounded-2xl border border-emerald-900/70 space-y-2.5">
-          <h3 class="text-xs font-bold uppercase tracking-wider text-[#F7C600]">Jacme &amp; Kerala Delights Brand Theme</h3>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-[#F7C600]">Catalogue Colour Themes (6 Presets)</h3>
           <div class="grid grid-cols-1 gap-2">
             <button id="theme-opt-signature" onclick="updateState('brandTheme', 'signature')" class="p-2.5 rounded-xl text-left border-2 border-[#F7C600] bg-[#135E2B]/60 transition flex items-center justify-between">
               <div>
                 <div class="text-xs font-extrabold text-white">🌿 Jacme &amp; KD Signature</div>
-                <div class="text-[11px] text-emerald-200/80">Deep Forest Green frame, Golden Mango banner &amp; warm cream cards</div>
+                <div class="text-[11px] text-emerald-200/80">Deep Forest Green frame &amp; Golden Mango accents</div>
               </div>
               <div class="flex items-center gap-1 shrink-0">
                 <span class="w-4 h-4 rounded-full bg-[#135E2B] border border-white/40"></span>
@@ -223,10 +250,22 @@
               </div>
             </button>
 
+            <button id="theme-opt-lotus" onclick="updateState('brandTheme', 'lotus')" class="p-2.5 rounded-xl text-left border border-emerald-900 bg-[#121914] transition flex items-center justify-between">
+              <div>
+                <div class="text-xs font-extrabold text-sky-300">🪷 Lotus Royal Blue</div>
+                <div class="text-[11px] text-emerald-200/75">Royal Cobalt Blue, Lotus Magenta Pink &amp; Lime Green</div>
+              </div>
+              <div class="flex items-center gap-1 shrink-0">
+                <span class="w-4 h-4 rounded-full bg-[#091AD1] border border-white/40"></span>
+                <span class="w-4 h-4 rounded-full bg-[#FF00D4] border border-white/40"></span>
+                <span class="w-4 h-4 rounded-full bg-[#39FF14] border border-white/40"></span>
+              </div>
+            </button>
+
             <button id="theme-opt-golden" onclick="updateState('brandTheme', 'golden')" class="p-2.5 rounded-xl text-left border border-emerald-900 bg-[#121914] transition flex items-center justify-between">
               <div>
                 <div class="text-xs font-extrabold text-[#F7C600]">🥭 Golden Harvest</div>
-                <div class="text-[11px] text-emerald-200/75">Vibrant Kerala Delights yellow frame with Forest Green badges</div>
+                <div class="text-[11px] text-emerald-200/75">Vibrant Kerala Delights yellow frame with Forest Green</div>
               </div>
               <div class="flex items-center gap-1 shrink-0">
                 <span class="w-4 h-4 rounded-full bg-[#F7C600] border border-black/20"></span>
@@ -234,10 +273,32 @@
               </div>
             </button>
 
+            <button id="theme-opt-spice" onclick="updateState('brandTheme', 'spice')" class="p-2.5 rounded-xl text-left border border-emerald-900 bg-[#121914] transition flex items-center justify-between">
+              <div>
+                <div class="text-xs font-extrabold text-rose-300">🌶️ Spice Market Crimson</div>
+                <div class="text-[11px] text-emerald-200/75">Rich Kerala Chilli Red &amp; Turmeric Gold</div>
+              </div>
+              <div class="flex items-center gap-1 shrink-0">
+                <span class="w-4 h-4 rounded-full bg-[#991B1B] border border-white/40"></span>
+                <span class="w-4 h-4 rounded-full bg-[#F7C600] border border-white/40"></span>
+              </div>
+            </button>
+
+            <button id="theme-opt-coastal" onclick="updateState('brandTheme', 'coastal')" class="p-2.5 rounded-xl text-left border border-emerald-900 bg-[#121914] transition flex items-center justify-between">
+              <div>
+                <div class="text-xs font-extrabold text-teal-300">🌴 Coastal Backwaters Teal</div>
+                <div class="text-[11px] text-emerald-200/75">Deep Lagoon Teal &amp; Warm Marigold</div>
+              </div>
+              <div class="flex items-center gap-1 shrink-0">
+                <span class="w-4 h-4 rounded-full bg-[#0F4C5C] border border-white/40"></span>
+                <span class="w-4 h-4 rounded-full bg-[#FBB03B] border border-white/40"></span>
+              </div>
+            </button>
+
             <button id="theme-opt-clean" onclick="updateState('brandTheme', 'clean')" class="p-2.5 rounded-xl text-left border border-emerald-900 bg-[#121914] transition flex items-center justify-between">
               <div>
                 <div class="text-xs font-extrabold text-gray-100">📄 Clean Print White</div>
-                <div class="text-[11px] text-emerald-200/75">White backdrop with Forest Green &amp; Gold borders for low-ink printing</div>
+                <div class="text-[11px] text-emerald-200/75">Low-ink white backdrop with crisp green &amp; gold accents</div>
               </div>
               <div class="flex items-center gap-1 shrink-0">
                 <span class="w-4 h-4 rounded-full bg-white border border-gray-400"></span>
@@ -249,12 +310,28 @@
 
         <!-- Logos Upload Section -->
         <div class="bg-[#1a241c] p-3.5 rounded-2xl border border-emerald-900/70 space-y-3">
-          <h3 class="text-xs font-bold uppercase tracking-wider text-[#F7C600]">Brand Logos</h3>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-[#F7C600]">Brand / Store Logos</h3>
+
+          <!-- Single vs Dual Brand Display Selector -->
+          <div>
+            <label class="block text-[11px] text-emerald-200/75 mb-1.5">Active Brand / Store Mode</label>
+            <div class="grid grid-cols-3 gap-1.5">
+              <button id="brand-mode-both" onclick="updateState('brandDisplayMode', 'both')" class="py-1.5 px-2 rounded-lg text-[11px] font-bold border border-[#F7C600] bg-[#135E2B] text-white transition">
+                Both Logos
+              </button>
+              <button id="brand-mode-primary" onclick="updateState('brandDisplayMode', 'primary')" class="py-1.5 px-2 rounded-lg text-[11px] font-bold border border-emerald-900 bg-[#101712] text-emerald-200/75 transition">
+                Brand 1 Only
+              </button>
+              <button id="brand-mode-secondary" onclick="updateState('brandDisplayMode', 'secondary')" class="py-1.5 px-2 rounded-lg text-[11px] font-bold border border-emerald-900 bg-[#101712] text-emerald-200/75 transition">
+                Brand 2 Only
+              </button>
+            </div>
+          </div>
           
           <div class="grid grid-cols-2 gap-3">
             <!-- Primary Logo -->
             <div class="bg-[#121914] p-3 rounded-xl border border-emerald-900/70 flex flex-col items-center text-center gap-2">
-              <span class="text-[11px] font-semibold text-emerald-100">Kerala Delights Logo</span>
+              <span class="text-[11px] font-semibold text-emerald-100">Brand 1 (Primary)</span>
               <div id="preview-primary-logo-thumb" class="h-14 w-full flex items-center justify-center bg-black/25 rounded-lg p-1 overflow-hidden"></div>
               <div class="flex gap-1.5 w-full">
                 <label class="flex-1 py-1.5 px-2 rounded-lg bg-[#1E7E34] hover:bg-[#23923d] text-white text-[11px] font-bold cursor-pointer text-center transition">
@@ -267,7 +344,7 @@
 
             <!-- Secondary / Partner Logo -->
             <div class="bg-[#121914] p-3 rounded-xl border border-emerald-900/70 flex flex-col items-center text-center gap-2">
-              <span class="text-[11px] font-semibold text-emerald-100">Jacme Partner Logo</span>
+              <span class="text-[11px] font-semibold text-emerald-100">Brand 2 / Store Logo</span>
               <div id="preview-secondary-logo-thumb" class="h-14 w-full flex items-center justify-center bg-black/25 rounded-lg p-1 overflow-hidden"></div>
               <div class="flex gap-1.5 w-full">
                 <label class="flex-1 py-1.5 px-2 rounded-lg bg-[#1E7E34] hover:bg-[#23923d] text-white text-[11px] font-bold cursor-pointer text-center transition">
@@ -279,9 +356,16 @@
             </div>
           </div>
 
-          <div class="flex items-center justify-between pt-1">
-            <label class="text-xs text-emerald-100">Show NZ Proudly Supplying Badge</label>
-            <input type="checkbox" id="toggle-corner-logo" checked onchange="updateState('showCornerLogo', this.checked)" class="w-4 h-4 accent-[#F7C600] rounded cursor-pointer" />
+          <div class="space-y-2 pt-1 border-t border-emerald-900/50">
+            <div class="flex items-center justify-between">
+              <label class="text-xs text-emerald-100">Show "Official Brand Partnership" Pill</label>
+              <input type="checkbox" id="toggle-partnership-pill" checked onchange="updateState('showPartnershipPill', this.checked)" class="w-4 h-4 accent-[#F7C600] rounded cursor-pointer" />
+            </div>
+
+            <div class="flex items-center justify-between">
+              <label class="text-xs text-emerald-100">Show NZ Proudly Supplying Badge</label>
+              <input type="checkbox" id="toggle-corner-logo" checked onchange="updateState('showCornerLogo', this.checked)" class="w-4 h-4 accent-[#F7C600] rounded cursor-pointer" />
+            </div>
           </div>
         </div>
 
@@ -289,6 +373,11 @@
         <div class="bg-[#1a241c] p-3.5 rounded-2xl border border-emerald-900/70 space-y-3">
           <h3 class="text-xs font-bold uppercase tracking-wider text-[#F7C600]">Headings &amp; Footer Text</h3>
           
+          <div>
+            <label class="block text-[11px] text-emerald-200/75 mb-1">Top Partnership Pill Text</label>
+            <input type="text" id="input-partnership-text" oninput="updateState('partnershipText', this.value)" class="w-full px-3 py-2 rounded-xl bg-[#101712] border border-emerald-900 text-sm text-white focus:border-[#F7C600] focus:outline-none" />
+          </div>
+
           <div>
             <label class="block text-[11px] text-emerald-200/75 mb-1">Main Poster Headline</label>
             <input type="text" id="input-title" oninput="updateState('title', this.value)" class="w-full px-3 py-2 rounded-xl bg-[#101712] border border-emerald-900 text-sm text-white focus:border-[#F7C600] focus:outline-none" />
@@ -367,20 +456,20 @@
         <!-- WARM CREAM CATALOGUE BOARD WITH BRAND ACCENTS -->
         <div id="poster-board" class="poster-parchment w-full rounded-xl overflow-hidden flex flex-col justify-between relative border-[3px] border-[#F7C600]">
           
-          <!-- DUAL-BRAND HEADER BANNER (JACME + KERALA DELIGHTS) -->
+          <!-- HEADER BANNER (DYNAMIC SINGLE OR DUAL BRAND) -->
           <div id="poster-header-bar" class="bg-gradient-to-r from-[#135E2B] via-[#1E7E34] to-[#135E2B] px-4 py-3.5 sm:px-7 sm:py-4 flex flex-col md:flex-row items-center justify-between gap-3 border-b-4 border-[#F7C600]">
             
-            <!-- Left: Jacme Logo -->
-            <div class="flex items-center gap-2.5 shrink-0">
+            <!-- Left Logo Slot (Brand 2 in Both mode, or Single Active Logo in Single mode) -->
+            <div id="poster-left-logo-group" class="flex items-center gap-2.5 shrink-0">
               <div id="poster-secondary-logo" class="h-14 sm:h-16 flex items-center justify-center"></div>
-              <span class="md:hidden font-black text-[#F7C600] text-lg">+</span>
+              <span id="poster-mobile-plus" class="md:hidden font-black text-[#F7C600] text-lg">+</span>
               <div id="poster-primary-logo-mobile" class="md:hidden h-14 flex items-center justify-center"></div>
             </div>
 
-            <!-- Center: Title, Golden Subtitle Pill & NZ Supplying Badge -->
+            <!-- Center: Title, Subtitle Pill & Optional Badges -->
             <div class="text-center flex-1 px-2 flex flex-col items-center">
-              <div class="flex flex-wrap items-center justify-center gap-2 mb-2">
-                <span class="text-[10px] sm:text-[11px] font-black uppercase tracking-widest text-[#F7C600] bg-black/25 px-3 py-1 rounded-full border border-[#F7C600]/40 leading-normal">
+              <div id="poster-top-pills-row" class="flex flex-wrap items-center justify-center gap-2 mb-2">
+                <span id="poster-partnership-pill" class="text-[10px] sm:text-[11px] font-black uppercase tracking-widest text-[#F7C600] bg-black/25 px-3 py-1 rounded-full border border-[#F7C600]/40 leading-normal">
                   Official Brand Partnership
                 </span>
                 <span id="poster-nz-pill" class="inline-flex items-center gap-1 text-[10px] sm:text-[11px] font-extrabold text-[#135E2B] bg-[#FFFDF5] px-3 py-1 rounded-full border border-[#F7C600] leading-normal">
@@ -391,14 +480,14 @@
               <h2 id="poster-title-display" class="font-poster-display text-2xl sm:text-3xl lg:text-[38px] font-bold text-white uppercase tracking-tight leading-snug py-0.5 drop-shadow">
                 OUR AUTHENTIC KERALA RANGE
               </h2>
-              <div class="mt-2 inline-flex items-center justify-center bg-[#F7C600] px-5 py-1.5 rounded-full shadow-sm border border-[#4A2511]/20">
+              <div id="poster-subtitle-pill" class="mt-2 inline-flex items-center justify-center bg-[#F7C600] px-5 py-1.5 rounded-full shadow-sm border border-[#4A2511]/20">
                 <p id="poster-subtitle-display" class="text-xs sm:text-sm font-black text-[#135E2B] uppercase tracking-widest leading-normal">
                   FRESH FROM THE FREEZER
                 </p>
               </div>
             </div>
 
-            <!-- Right: Kerala Delights Logo -->
+            <!-- Right Logo Slot (Brand 1 in Both mode, or Single Active Logo mirror in Single mode) -->
             <div id="poster-primary-logo" class="hidden md:flex h-16 lg:h-[70px] items-center justify-center shrink-0"></div>
           </div>
 
@@ -410,7 +499,7 @@
           <!-- BRANDED FOOTER BAR -->
           <div id="poster-footer-bar" class="bg-[#135E2B] px-5 py-3 sm:px-7 border-t-4 border-[#F7C600] flex flex-col sm:flex-row items-center justify-between gap-2 text-white">
             <div class="flex items-center gap-2 text-center sm:text-left">
-              <span class="inline-block w-2.5 h-2.5 rounded-full bg-[#F7C600] hidden sm:inline-block"></span>
+              <span id="poster-footer-dot" class="inline-block w-2.5 h-2.5 rounded-full bg-[#F7C600] hidden sm:inline-block"></span>
               <span id="poster-footer-left-display" class="text-xs sm:text-sm font-bold tracking-tight text-white">
                 Auckland &amp; nationwide stockists • Kiwiland Trades Ltd
               </span>
@@ -419,13 +508,13 @@
               </span>
             </div>
 
-            <div class="flex items-center gap-2.5 bg-[#0e4720] px-3 py-1 rounded-xl border border-[#F7C600]/40">
+            <div id="poster-footer-partner-box" class="flex items-center gap-2.5 bg-black/25 px-3.5 py-1.5 rounded-xl border border-[#F7C600]/40">
               <span id="poster-footer-partner-display" class="text-xs font-bold text-[#FFFDF5]">
                 Brought to you by
               </span>
               <div class="flex items-center gap-1.5">
                 <div id="poster-footer-secondary-logo" class="h-8 flex items-center"></div>
-                <span class="font-black text-[#F7C600] text-sm">&amp;</span>
+                <span id="poster-footer-amp" class="font-black text-[#F7C600] text-sm">&amp;</span>
                 <div id="poster-footer-primary-logo" class="h-8 flex items-center"></div>
               </div>
             </div>
@@ -503,13 +592,16 @@
     const DEFAULT_STATE = {
       title: "OUR AUTHENTIC KERALA RANGE",
       subtitle: "FRESH FROM THE FREEZER",
+      partnershipText: "Official Brand Partnership",
       badgeText: "Proudly Supplying NZ",
       footerLeft: "Auckland & nationwide stockists • Kiwiland Trades Ltd",
       footerPartnerText: "Brought to you by",
-      brandTheme: "signature", // 'signature' | 'golden' | 'clean'
+      brandTheme: "signature", // 'signature' | 'lotus' | 'golden' | 'spice' | 'coastal' | 'clean'
+      brandDisplayMode: "both", // 'both' | 'primary' | 'secondary'
       aspect: "landscape",
       showCarton: true,
       showGst: true,
+      showPartnershipPill: true,
       showCornerLogo: true,
       primaryLogo: null,
       secondaryLogo: null,
@@ -909,6 +1001,7 @@
     }
 
     function syncControlInputs() {
+      document.getElementById("input-partnership-text").value = appState.partnershipText || "Official Brand Partnership";
       document.getElementById("input-title").value = appState.title;
       document.getElementById("input-subtitle").value = appState.subtitle;
       document.getElementById("input-badge").value = appState.badgeText;
@@ -916,6 +1009,7 @@
       document.getElementById("input-footer-partner").value = appState.footerPartnerText;
       document.getElementById("toggle-carton").checked = appState.showCarton;
       document.getElementById("toggle-gst").checked = appState.showGst;
+      document.getElementById("toggle-partnership-pill").checked = appState.showPartnershipPill !== false;
       document.getElementById("toggle-corner-logo").checked = appState.showCornerLogo;
 
       // Logo thumbs in settings
@@ -927,8 +1021,20 @@
         ? `<img src="${appState.secondaryLogo}" class="max-h-full max-w-full object-contain" />`
         : DEFAULT_JACME_LOGO_SVG;
 
+      // Brand Display Mode toggle buttons
+      const modes = ["both", "primary", "secondary"];
+      modes.forEach(m => {
+        const btn = document.getElementById(`brand-mode-${m}`);
+        if (!btn) return;
+        if ((appState.brandDisplayMode || "both") === m) {
+          btn.className = "py-1.5 px-2 rounded-lg text-[11px] font-bold border border-[#F7C600] bg-[#135E2B] text-white transition shadow";
+        } else {
+          btn.className = "py-1.5 px-2 rounded-lg text-[11px] font-bold border border-emerald-900 bg-[#101712] text-emerald-200/75 hover:text-white transition";
+        }
+      });
+
       // Brand Theme active buttons
-      const themes = ["signature", "golden", "clean"];
+      const themes = ["signature", "lotus", "golden", "spice", "coastal", "clean"];
       themes.forEach(t => {
         const btn = document.getElementById(`theme-opt-${t}`);
         if (!btn) return;
@@ -1075,27 +1181,160 @@
       const board = document.getElementById("poster-board");
       const headerBar = document.getElementById("poster-header-bar");
       const footerBar = document.getElementById("poster-footer-bar");
+      const subtitlePill = document.getElementById("poster-subtitle-pill");
+      const subtitleDisplay = document.getElementById("poster-subtitle-display");
+      const partnershipPill = document.getElementById("poster-partnership-pill");
+      const footerDot = document.getElementById("poster-footer-dot");
+      const footerGst = document.getElementById("poster-gst-footer-note");
+      const footerPartnerBox = document.getElementById("poster-footer-partner-box");
       const grid = document.getElementById("poster-grid");
 
-      // Apply selected Jacme & Kerala Delights Brand Theme
-      wrapper.classList.remove("theme-signature", "theme-golden", "theme-clean");
-      if (appState.brandTheme === "golden") {
-        wrapper.classList.add("theme-golden");
-        board.className = "poster-parchment w-full rounded-xl overflow-hidden flex flex-col justify-between relative border-[3px] border-[#135E2B]";
-        headerBar.className = "bg-gradient-to-r from-[#135E2B] via-[#1E7E34] to-[#135E2B] px-4 py-3.5 sm:px-7 sm:py-4 flex flex-col md:flex-row items-center justify-between gap-3 border-b-4 border-[#F7C600]";
-        footerBar.className = "bg-[#135E2B] px-5 py-3 sm:px-7 border-t-4 border-[#F7C600] flex flex-col sm:flex-row items-center justify-between gap-2 text-white";
-      } else if (appState.brandTheme === "clean") {
-        wrapper.classList.add("theme-clean");
-        board.className = "bg-white w-full rounded-xl overflow-hidden flex flex-col justify-between relative border-[3px] border-[#135E2B] shadow-xl";
-        headerBar.className = "bg-[#135E2B] px-4 py-3.5 sm:px-7 sm:py-4 flex flex-col md:flex-row items-center justify-between gap-3 border-b-4 border-[#F7C600]";
-        footerBar.className = "bg-[#135E2B] px-5 py-3 sm:px-7 border-t-4 border-[#F7C600] flex flex-col sm:flex-row items-center justify-between gap-2 text-white";
-      } else {
-        // Default: Jacme & KD Signature
-        wrapper.classList.add("theme-signature");
-        board.className = "poster-parchment w-full rounded-xl overflow-hidden flex flex-col justify-between relative border-[3px] border-[#F7C600]";
-        headerBar.className = "bg-gradient-to-r from-[#135E2B] via-[#1E7E34] to-[#135E2B] px-4 py-3.5 sm:px-7 sm:py-4 flex flex-col md:flex-row items-center justify-between gap-3 border-b-4 border-[#F7C600]";
-        footerBar.className = "bg-[#135E2B] px-5 py-3 sm:px-7 border-t-4 border-[#F7C600] flex flex-col sm:flex-row items-center justify-between gap-2 text-white";
-      }
+      // Theme configuration tokens for all 6 themes
+      const themeConfigs = {
+        signature: {
+          wrapperClass: "theme-signature",
+          boardClass: "poster-parchment w-full rounded-xl overflow-hidden flex flex-col justify-between relative border-[3px] border-[#F7C600]",
+          headerClass: "bg-gradient-to-r from-[#135E2B] via-[#1E7E34] to-[#135E2B] px-4 py-3.5 sm:px-7 sm:py-4 flex flex-col md:flex-row items-center justify-between gap-3 border-b-4 border-[#F7C600]",
+          footerClass: "bg-[#135E2B] px-5 py-3 sm:px-7 border-t-4 border-[#F7C600] flex flex-col sm:flex-row items-center justify-between gap-2 text-white",
+          subtitlePillBg: "#F7C600",
+          subtitleText: "#135E2B",
+          accentColor: "#F7C600",
+          cardBorder: "border-[#1E7E34]/35 hover:border-[#1E7E34]",
+          cardFooterBorder: "#F7C600",
+          cardTitleColor: "#4A2511",
+          cardWeightColor: "#1E7E34",
+          priceBg: "#135E2B",
+          priceBorder: "#F7C600",
+          priceStar: "#F7C600",
+          promoBg: "#F7C600",
+          promoText: "#135E2B",
+          promoBorder: "#135E2B",
+          ctnBg: "#e6f4ea",
+          ctnText: "#135E2B"
+        },
+        lotus: {
+          wrapperClass: "theme-lotus",
+          boardClass: "bg-[#F8FAFF] w-full rounded-xl overflow-hidden flex flex-col justify-between relative border-[3px] border-[#39FF14]",
+          headerClass: "bg-gradient-to-r from-[#06149E] via-[#0D25E6] to-[#06149E] px-4 py-3.5 sm:px-7 sm:py-4 flex flex-col md:flex-row items-center justify-between gap-3 border-b-4 border-[#39FF14]",
+          footerClass: "bg-[#06149E] px-5 py-3 sm:px-7 border-t-4 border-[#39FF14] flex flex-col sm:flex-row items-center justify-between gap-2 text-white",
+          subtitlePillBg: "#FF00D4",
+          subtitleText: "#FFFFFF",
+          accentColor: "#39FF14",
+          cardBorder: "border-[#0D25E6]/35 hover:border-[#0D25E6]",
+          cardFooterBorder: "#39FF14",
+          cardTitleColor: "#06149E",
+          cardWeightColor: "#C800A6",
+          priceBg: "#06149E",
+          priceBorder: "#39FF14",
+          priceStar: "#39FF14",
+          promoBg: "#FF00D4",
+          promoText: "#FFFFFF",
+          promoBorder: "#FFFFFF",
+          ctnBg: "#eef2ff",
+          ctnText: "#06149E"
+        },
+        golden: {
+          wrapperClass: "theme-golden",
+          boardClass: "poster-parchment w-full rounded-xl overflow-hidden flex flex-col justify-between relative border-[3px] border-[#135E2B]",
+          headerClass: "bg-gradient-to-r from-[#135E2B] via-[#1E7E34] to-[#135E2B] px-4 py-3.5 sm:px-7 sm:py-4 flex flex-col md:flex-row items-center justify-between gap-3 border-b-4 border-[#F7C600]",
+          footerClass: "bg-[#135E2B] px-5 py-3 sm:px-7 border-t-4 border-[#F7C600] flex flex-col sm:flex-row items-center justify-between gap-2 text-white",
+          subtitlePillBg: "#F7C600",
+          subtitleText: "#135E2B",
+          accentColor: "#F7C600",
+          cardBorder: "border-[#135E2B]/40 hover:border-[#135E2B]",
+          cardFooterBorder: "#1E7E34",
+          cardTitleColor: "#135E2B",
+          cardWeightColor: "#92400E",
+          priceBg: "#F7C600",
+          priceBorder: "#135E2B",
+          priceStar: "#135E2B",
+          promoBg: "#135E2B",
+          promoText: "#F7C600",
+          promoBorder: "#F7C600",
+          ctnBg: "#fef3c7",
+          ctnText: "#135E2B"
+        },
+        spice: {
+          wrapperClass: "theme-spice",
+          boardClass: "poster-parchment w-full rounded-xl overflow-hidden flex flex-col justify-between relative border-[3px] border-[#F7C600]",
+          headerClass: "bg-gradient-to-r from-[#7F1D1D] via-[#B91C1C] to-[#7F1D1D] px-4 py-3.5 sm:px-7 sm:py-4 flex flex-col md:flex-row items-center justify-between gap-3 border-b-4 border-[#F7C600]",
+          footerClass: "bg-[#7F1D1D] px-5 py-3 sm:px-7 border-t-4 border-[#F7C600] flex flex-col sm:flex-row items-center justify-between gap-2 text-white",
+          subtitlePillBg: "#F7C600",
+          subtitleText: "#7F1D1D",
+          accentColor: "#F7C600",
+          cardBorder: "border-[#991B1B]/35 hover:border-[#991B1B]",
+          cardFooterBorder: "#F7C600",
+          cardTitleColor: "#7F1D1D",
+          cardWeightColor: "#B45309",
+          priceBg: "#991B1B",
+          priceBorder: "#F7C600",
+          priceStar: "#F7C600",
+          promoBg: "#F7C600",
+          promoText: "#7F1D1D",
+          promoBorder: "#7F1D1D",
+          ctnBg: "#fee2e2",
+          ctnText: "#7F1D1D"
+        },
+        coastal: {
+          wrapperClass: "theme-coastal",
+          boardClass: "bg-[#F4FBFB] w-full rounded-xl overflow-hidden flex flex-col justify-between relative border-[3px] border-[#FBB03B]",
+          headerClass: "bg-gradient-to-r from-[#082F49] via-[#0F4C5C] to-[#082F49] px-4 py-3.5 sm:px-7 sm:py-4 flex flex-col md:flex-row items-center justify-between gap-3 border-b-4 border-[#FBB03B]",
+          footerClass: "bg-[#082F49] px-5 py-3 sm:px-7 border-t-4 border-[#FBB03B] flex flex-col sm:flex-row items-center justify-between gap-2 text-white",
+          subtitlePillBg: "#FBB03B",
+          subtitleText: "#082F49",
+          accentColor: "#FBB03B",
+          cardBorder: "border-[#0F4C5C]/35 hover:border-[#0F4C5C]",
+          cardFooterBorder: "#FBB03B",
+          cardTitleColor: "#082F49",
+          cardWeightColor: "#0F766E",
+          priceBg: "#0F4C5C",
+          priceBorder: "#FBB03B",
+          priceStar: "#FBB03B",
+          promoBg: "#FBB03B",
+          promoText: "#082F49",
+          promoBorder: "#082F49",
+          ctnBg: "#ccfbf1",
+          ctnText: "#0F4C5C"
+        },
+        clean: {
+          wrapperClass: "theme-clean",
+          boardClass: "bg-white w-full rounded-xl overflow-hidden flex flex-col justify-between relative border-[3px] border-[#135E2B] shadow-xl",
+          headerClass: "bg-[#135E2B] px-4 py-3.5 sm:px-7 sm:py-4 flex flex-col md:flex-row items-center justify-between gap-3 border-b-4 border-[#F7C600]",
+          footerClass: "bg-[#135E2B] px-5 py-3 sm:px-7 border-t-4 border-[#F7C600] flex flex-col sm:flex-row items-center justify-between gap-2 text-white",
+          subtitlePillBg: "#F7C600",
+          subtitleText: "#135E2B",
+          accentColor: "#F7C600",
+          cardBorder: "border-[#135E2B]/30 hover:border-[#135E2B]",
+          cardFooterBorder: "#F7C600",
+          cardTitleColor: "#135E2B",
+          cardWeightColor: "#1E7E34",
+          priceBg: "#135E2B",
+          priceBorder: "#F7C600",
+          priceStar: "#F7C600",
+          promoBg: "#F7C600",
+          promoText: "#135E2B",
+          promoBorder: "#135E2B",
+          ctnBg: "#f3f4f6",
+          ctnText: "#135E2B"
+        }
+      };
+
+      const cfg = themeConfigs[appState.brandTheme] || themeConfigs.signature;
+
+      // Apply selected Theme classes & accent colours
+      wrapper.classList.remove("theme-signature", "theme-lotus", "theme-golden", "theme-spice", "theme-coastal", "theme-clean");
+      wrapper.classList.add(cfg.wrapperClass);
+      board.className = cfg.boardClass;
+      headerBar.className = cfg.headerClass;
+      footerBar.className = cfg.footerClass;
+
+      subtitlePill.style.backgroundColor = cfg.subtitlePillBg;
+      subtitleDisplay.style.color = cfg.subtitleText;
+      partnershipPill.style.color = cfg.accentColor;
+      partnershipPill.style.borderColor = cfg.accentColor;
+      footerDot.style.backgroundColor = cfg.accentColor;
+      footerGst.style.color = cfg.accentColor;
+      footerPartnerBox.style.borderColor = cfg.accentColor;
 
       // Aspect ratio sizing
       if (appState.aspect === "portrait") {
@@ -1108,20 +1347,67 @@
         grid.className = "grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3.5 sm:gap-4 p-4 sm:p-5";
       }
 
-      // Dual Brand Logos in Header & Footer
+      // Brand Logos (Supports Both, Primary Only, or Secondary Only)
       const primaryLogoHtml = appState.primaryLogo
-        ? `<img src="${appState.primaryLogo}" alt="Kerala Delights Logo" class="h-full w-auto object-contain" />`
+        ? `<img src="${appState.primaryLogo}" alt="Brand 1 Logo" class="h-full w-auto object-contain" />`
         : DEFAULT_KD_LOGO_SVG;
 
       const secondaryLogoHtml = appState.secondaryLogo
-        ? `<img src="${appState.secondaryLogo}" alt="Jacme Logo" class="h-full w-auto object-contain" />`
+        ? `<img src="${appState.secondaryLogo}" alt="Brand 2 Logo" class="h-full w-auto object-contain" />`
         : DEFAULT_JACME_LOGO_SVG;
 
-      document.getElementById("poster-secondary-logo").innerHTML = secondaryLogoHtml;
-      document.getElementById("poster-primary-logo").innerHTML = primaryLogoHtml;
-      document.getElementById("poster-primary-logo-mobile").innerHTML = primaryLogoHtml;
-      document.getElementById("poster-footer-primary-logo").innerHTML = primaryLogoHtml;
-      document.getElementById("poster-footer-secondary-logo").innerHTML = secondaryLogoHtml;
+      const mode = appState.brandDisplayMode || "both";
+      const headerLeftLogo = document.getElementById("poster-secondary-logo");
+      const headerRightLogo = document.getElementById("poster-primary-logo");
+      const headerMobilePrimary = document.getElementById("poster-primary-logo-mobile");
+      const headerMobilePlus = document.getElementById("poster-mobile-plus");
+
+      const footerLeftLogo = document.getElementById("poster-footer-secondary-logo");
+      const footerRightLogo = document.getElementById("poster-footer-primary-logo");
+      const footerAmp = document.getElementById("poster-footer-amp");
+
+      if (mode === "primary") {
+        headerLeftLogo.innerHTML = primaryLogoHtml;
+        headerRightLogo.innerHTML = primaryLogoHtml;
+        headerMobilePrimary.classList.add("hidden");
+        headerMobilePlus.classList.add("hidden");
+
+        footerLeftLogo.classList.add("hidden");
+        footerAmp.classList.add("hidden");
+        footerRightLogo.classList.remove("hidden");
+        footerRightLogo.innerHTML = primaryLogoHtml;
+      } else if (mode === "secondary") {
+        headerLeftLogo.innerHTML = secondaryLogoHtml;
+        headerRightLogo.innerHTML = secondaryLogoHtml;
+        headerMobilePrimary.classList.add("hidden");
+        headerMobilePlus.classList.add("hidden");
+
+        footerRightLogo.classList.add("hidden");
+        footerAmp.classList.add("hidden");
+        footerLeftLogo.classList.remove("hidden");
+        footerLeftLogo.innerHTML = secondaryLogoHtml;
+      } else {
+        headerLeftLogo.innerHTML = secondaryLogoHtml;
+        headerRightLogo.innerHTML = primaryLogoHtml;
+        headerMobilePrimary.classList.remove("hidden");
+        headerMobilePlus.classList.remove("hidden");
+        headerMobilePrimary.innerHTML = primaryLogoHtml;
+
+        footerLeftLogo.classList.remove("hidden");
+        footerAmp.classList.remove("hidden");
+        footerRightLogo.classList.remove("hidden");
+        footerLeftLogo.innerHTML = secondaryLogoHtml;
+        footerRightLogo.innerHTML = primaryLogoHtml;
+      }
+
+      // Optional Partnership Pill & NZ Badge
+      if (appState.showPartnershipPill !== false) {
+        partnershipPill.classList.remove("hidden");
+        partnershipPill.classList.add("inline-block");
+      } else {
+        partnershipPill.classList.add("hidden");
+        partnershipPill.classList.remove("inline-block");
+      }
 
       const nzPill = document.getElementById("poster-nz-pill");
       if (appState.showCornerLogo) {
@@ -1133,6 +1419,7 @@
       }
 
       // Text fields
+      partnershipPill.textContent = appState.partnershipText || "Official Brand Partnership";
       document.getElementById("poster-title-display").textContent = appState.title;
       document.getElementById("poster-subtitle-display").textContent = appState.subtitle;
       document.getElementById("poster-badge-display").textContent = appState.badgeText;
@@ -1140,17 +1427,17 @@
       document.getElementById("poster-footer-partner-display").textContent = appState.footerPartnerText;
 
       // GST badges
-      const gstFooter = document.getElementById("poster-gst-footer-note");
       const gstPill = document.getElementById("gst-status-pill");
       if (appState.showGst) {
-        gstFooter.textContent = "(*Prices Incl. GST)";
+        footerGst.textContent = "(*Prices Incl. GST)";
         gstPill.textContent = "Prices Incl. GST (NZD)";
       } else {
-        gstFooter.textContent = "(*Prices Excl. GST)";
+        footerGst.textContent = "(*Prices Excl. GST)";
         gstPill.textContent = "Prices Excl. GST (NZD)";
       }
 
       // Render Hero-Sized Widescreen Product Cards
+      const priceTextColor = appState.brandTheme === "golden" ? "#135E2B" : "#FFFFFF";
       grid.innerHTML = appState.products.map(item => {
         const currentZoom = item.zoom || 112;
         const fitMode = item.fit || "cover";
@@ -1158,12 +1445,13 @@
           ? `<img src="${item.image}" alt="${escapeHtml(item.name)}" style="transform: scale(${currentZoom / 100});" class="w-full h-full ${fitMode === 'contain' ? 'object-contain bg-[#FFFDF5] p-1' : 'object-cover'} transition-transform duration-200" />`
           : createPlaceholderPackSVG(item.name, item.theme);
 
+        // Generous vertical padding & line-height so html2canvas never clips PROMO SPECIAL
         const promoBadge = item.promo
-          ? `<span class="absolute top-2.5 left-2.5 z-10 bg-[#F7C600] text-[#135E2B] border border-[#135E2B]/40 text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full shadow-md tracking-wide">Promo Special</span>`
+          ? `<span style="background-color: ${cfg.promoBg}; color: ${cfg.promoText}; border-color: ${cfg.promoBorder};" class="absolute top-2.5 left-2.5 z-10 border text-[10px] font-black uppercase px-3 py-1 rounded-full shadow-md tracking-wide leading-normal inline-flex items-center">Promo Special</span>`
           : "";
 
         const cartonBadge = appState.showCarton && item.carton
-          ? `<span class="shrink-0 text-[10px] font-extrabold text-[#135E2B] bg-[#e6f4ea] border border-[#1E7E34]/30 px-2 py-0.5 rounded-md">Ctn: ${escapeHtml(item.carton)}</span>`
+          ? `<span style="background-color: ${cfg.ctnBg}; color: ${cfg.ctnText};" class="shrink-0 text-[10px] font-extrabold border border-black/10 px-2 py-0.5 rounded-md leading-normal">Ctn: ${escapeHtml(item.carton)}</span>`
           : "";
 
         return `
@@ -1173,14 +1461,14 @@
             ondragleave="handleCardDragLeave(event)"
             ondrop="handleCardDrop(event, '${item.id}')"
             title="Click or drag & drop photo for ${escapeHtml(item.name)}"
-            class="bg-white rounded-xl border-2 border-[#1E7E34]/30 hover:border-[#1E7E34] overflow-hidden flex flex-col shadow-md hover:shadow-xl transition cursor-pointer relative group"
+            class="bg-white rounded-xl border-2 ${cfg.cardBorder} overflow-hidden flex flex-col shadow-md hover:shadow-xl transition cursor-pointer relative group"
           >
             ${promoBadge}
 
             <!-- Floating Top-Right Signature Price Tag -->
-            <div class="absolute top-2.5 right-2.5 z-10 bg-[#135E2B] text-white px-3.5 py-1.5 rounded-xl shadow-lg border-2 border-[#F7C600] flex items-center">
-              <span class="text-xs font-black text-[#F7C600] mr-0.5 leading-normal">*</span>
-              <span class="font-poster-display text-2xl sm:text-[26px] font-bold tracking-tight leading-normal text-white">
+            <div style="background-color: ${cfg.priceBg}; border-color: ${cfg.priceBorder};" class="absolute top-2.5 right-2.5 z-10 px-3.5 py-1.5 rounded-xl shadow-lg border-2 flex items-center">
+              <span style="color: ${cfg.priceStar};" class="text-xs font-black mr-0.5 leading-normal">*</span>
+              <span style="color: ${priceTextColor};" class="font-poster-display text-2xl sm:text-[26px] font-bold tracking-tight leading-normal">
                 ${escapeHtml(item.price)}
               </span>
             </div>
@@ -1195,13 +1483,13 @@
               </div>
             </div>
 
-            <!-- Sleek Bottom Info Bar (Generous line-height & no clipping for PNG/PDF export) -->
-            <div class="bg-[#FFFDF5] px-3.5 py-2.5 border-t-2 border-[#F7C600] flex items-center justify-between gap-2 min-h-[58px]">
+            <!-- Sleek Bottom Info Bar -->
+            <div style="border-top-color: ${cfg.cardFooterBorder};" class="bg-[#FFFDF5] px-3.5 py-2.5 border-t-2 flex items-center justify-between gap-2 min-h-[58px]">
               <div class="min-w-0 flex-1 overflow-visible">
-                <h3 class="font-poster-display text-[15px] sm:text-[17px] font-bold text-[#4A2511] leading-snug uppercase break-words">
+                <h3 style="color: ${cfg.cardTitleColor};" class="font-poster-display text-[15px] sm:text-[17px] font-bold leading-snug uppercase break-words">
                   ${escapeHtml(item.name)}
                 </h3>
-                <p class="text-[11px] font-extrabold text-[#1E7E34] leading-normal mt-0.5">
+                <p style="color: ${cfg.cardWeightColor};" class="text-[11px] font-extrabold leading-normal mt-0.5">
                   Pack Size: ${escapeHtml(item.weight)}
                 </p>
               </div>
