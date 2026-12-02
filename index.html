@@ -379,20 +379,20 @@
 
             <!-- Center: Title, Golden Subtitle Pill & NZ Supplying Badge -->
             <div class="text-center flex-1 px-2 flex flex-col items-center">
-              <div class="flex items-center justify-center gap-2 mb-1">
-                <span class="text-[10px] sm:text-[11px] font-black uppercase tracking-widest text-[#F7C600] bg-black/25 px-2.5 py-0.5 rounded-full border border-[#F7C600]/40">
+              <div class="flex flex-wrap items-center justify-center gap-2 mb-2">
+                <span class="text-[10px] sm:text-[11px] font-black uppercase tracking-widest text-[#F7C600] bg-black/25 px-3 py-1 rounded-full border border-[#F7C600]/40 leading-normal">
                   Official Brand Partnership
                 </span>
-                <span id="poster-nz-pill" class="inline-flex items-center gap-1 text-[10px] sm:text-[11px] font-extrabold text-[#135E2B] bg-[#FFFDF5] px-2.5 py-0.5 rounded-full border border-[#F7C600]">
+                <span id="poster-nz-pill" class="inline-flex items-center gap-1 text-[10px] sm:text-[11px] font-extrabold text-[#135E2B] bg-[#FFFDF5] px-3 py-1 rounded-full border border-[#F7C600] leading-normal">
                   <span>🇳🇿</span>
                   <span id="poster-badge-display">Proudly Supplying NZ</span>
                 </span>
               </div>
-              <h2 id="poster-title-display" class="font-poster-display text-2xl sm:text-3xl lg:text-[40px] font-bold text-white uppercase tracking-tight leading-none drop-shadow">
+              <h2 id="poster-title-display" class="font-poster-display text-2xl sm:text-3xl lg:text-[38px] font-bold text-white uppercase tracking-tight leading-snug py-0.5 drop-shadow">
                 OUR AUTHENTIC KERALA RANGE
               </h2>
-              <div class="mt-2 inline-block bg-[#F7C600] px-4 py-0.5 rounded-full shadow-sm border border-[#4A2511]/20">
-                <p id="poster-subtitle-display" class="text-xs sm:text-sm font-black text-[#135E2B] uppercase tracking-widest">
+              <div class="mt-2 inline-flex items-center justify-center bg-[#F7C600] px-5 py-1.5 rounded-full shadow-sm border border-[#4A2511]/20">
+                <p id="poster-subtitle-display" class="text-xs sm:text-sm font-black text-[#135E2B] uppercase tracking-widest leading-normal">
                   FRESH FROM THE FREEZER
                 </p>
               </div>
@@ -1178,9 +1178,9 @@
             ${promoBadge}
 
             <!-- Floating Top-Right Signature Price Tag -->
-            <div class="absolute top-2 right-2 z-10 bg-[#135E2B] text-white px-3 py-1 rounded-xl shadow-lg border-2 border-[#F7C600] flex items-baseline">
-              <span class="text-xs font-black text-[#F7C600] mr-0.5">*</span>
-              <span class="font-poster-display text-2xl sm:text-[26px] font-bold tracking-tight leading-none text-white">
+            <div class="absolute top-2.5 right-2.5 z-10 bg-[#135E2B] text-white px-3.5 py-1.5 rounded-xl shadow-lg border-2 border-[#F7C600] flex items-center">
+              <span class="text-xs font-black text-[#F7C600] mr-0.5 leading-normal">*</span>
+              <span class="font-poster-display text-2xl sm:text-[26px] font-bold tracking-tight leading-normal text-white">
                 ${escapeHtml(item.price)}
               </span>
             </div>
@@ -1195,13 +1195,13 @@
               </div>
             </div>
 
-            <!-- Sleek Compact Bottom Info Bar -->
-            <div class="bg-[#FFFDF5] px-3 py-2 border-t-2 border-[#F7C600] flex items-center justify-between gap-2">
-              <div class="min-w-0 flex-1">
-                <h3 class="font-poster-display text-base sm:text-[17px] font-bold text-[#4A2511] leading-tight uppercase truncate">
+            <!-- Sleek Bottom Info Bar (Generous line-height & no clipping for PNG/PDF export) -->
+            <div class="bg-[#FFFDF5] px-3.5 py-2.5 border-t-2 border-[#F7C600] flex items-center justify-between gap-2 min-h-[58px]">
+              <div class="min-w-0 flex-1 overflow-visible">
+                <h3 class="font-poster-display text-[15px] sm:text-[17px] font-bold text-[#4A2511] leading-snug uppercase break-words">
                   ${escapeHtml(item.name)}
                 </h3>
-                <p class="text-[11px] font-extrabold text-[#1E7E34] leading-tight mt-0.5">
+                <p class="text-[11px] font-extrabold text-[#1E7E34] leading-normal mt-0.5">
                   Pack Size: ${escapeHtml(item.weight)}
                 </p>
               </div>
